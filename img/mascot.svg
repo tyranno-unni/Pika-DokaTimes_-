@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Pika Doka Times mascot Tori, a cheerful star-eared little explorer holding a newspaper and a pencil">
+  <title>Tori — Pika Doka Times original mascot</title>
+  <desc>Original black-and-white ink-friendly mascot: a round little critter with star-tipped ears, holding a newspaper and a pencil.</desc>
+
+  <!-- tail (behind body) -->
+  <path d="M158 202 C188 212 216 198 218 176 C220 160 206 150 190 156 C202 164 204 178 194 188 C184 198 168 196 156 190 Z"
+        fill="#FFFFFF" stroke="#000000" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M204 168 l3.2 6.6 7.2 1 -5.2 5 1.2 7.1 -6.4 -3.4 -6.4 3.4 1.2 -7.1 -5.2 -5 7.2 -1 z"
+        fill="#000000"/>
+
+  <!-- feet -->
+  <ellipse cx="92" cy="222" rx="21" ry="11" fill="#FFFFFF" stroke="#000000" stroke-width="5"/>
+  <ellipse cx="148" cy="222" rx="21" ry="11" fill="#FFFFFF" stroke="#000000" stroke-width="5"/>
+  <path d="M84 224 v-6 M92 225 v-6 M100 224 v-6" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+  <path d="M140 224 v-6 M148 225 v-6 M156 224 v-6" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- ears -->
+  <path d="M74 80 C52 64 46 30 70 26 C86 24 98 46 102 66 Z"
+        fill="#FFFFFF" stroke="#000000" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M166 80 C188 64 194 30 170 26 C154 24 142 46 138 66 Z"
+        fill="#FFFFFF" stroke="#000000" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M76 68 C64 56 62 40 71 37 C80 35 88 48 92 60 Z"
+        fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M164 68 C176 56 178 40 169 37 C160 35 152 48 148 60 Z"
+        fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+  <!-- star tips on ears -->
+  <path d="M70 20 l4.2 9 9.8 1.2 -7.2 6.8 1.8 9.6 -8.6 -4.7 -8.6 4.7 1.8 -9.6 -7.2 -6.8 9.8 -1.2 z"
+        fill="#000000"/>
+  <path d="M170 20 l4.2 9 9.8 1.2 -7.2 6.8 1.8 9.6 -8.6 -4.7 -8.6 4.7 1.8 -9.6 -7.2 -6.8 9.8 -1.2 z"
+        fill="#000000"/>
+
+  <!-- body -->
+  <path d="M68 162 C68 128 92 112 120 112 C148 112 172 128 172 162 C172 196 150 216 120 216 C90 216 68 196 68 162 Z"
+        fill="#FFFFFF" stroke="#000000" stroke-width="5" stroke-linejoin="round"/>
+  <!-- belly patch -->
+  <path d="M120 150 C134 150 146 162 146 178 C146 194 134 204 120 204 C106 204 94 194 94 178 C94 162 106 150 120 150 Z"
+        fill="none" stroke="#000000" stroke-width="3" stroke-dasharray="0.1 7" stroke-linecap="round"/>
+
+  <!-- head -->
+  <circle cx="120" cy="108" r="60" fill="#FFFFFF" stroke="#000000" stroke-width="5"/>
+  <!-- tuft -->
+  <path d="M112 50 C110 38 120 34 122 46 C126 36 136 40 130 50"
+        fill="#FFFFFF" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- eyes -->
+  <ellipse cx="98" cy="104" rx="9" ry="12" fill="#000000"/>
+  <ellipse cx="142" cy="104" rx="9" ry="12" fill="#000000"/>
+  <circle cx="101" cy="99" r="3.2" fill="#FFFFFF"/>
+  <circle cx="145" cy="99" r="3.2" fill="#FFFFFF"/>
+  <circle cx="95" cy="109" r="1.5" fill="#FFFFFF"/>
+  <circle cx="139" cy="109" r="1.5" fill="#FFFFFF"/>
+  <!-- eyebrows -->
+  <path d="M88 86 Q98 80 108 84" fill="none" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M132 84 Q142 80 152 86" fill="none" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- whiskers -->
+  <path d="M70 118 L54 114 M70 126 L54 128" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+  <path d="M170 118 L186 114 M170 126 L186 128" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- nose & smile -->
+  <path d="M115 119 Q120 116 125 119 Q123 125 120 125 Q117 125 115 119 Z" fill="#000000"/>
+  <path d="M110 134 Q120 143 130 134" fill="none" stroke="#000000" stroke-width="4" stroke-linecap="round"/>
+  <path d="M104 130 Q100 128 99 132 M136 130 Q140 128 141 132" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- scarf -->
+  <path d="M82 146 Q120 160 158 146 L160 160 Q120 176 80 160 Z"
+        fill="#FFFFFF" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M150 160 L160 160 L166 186 L152 190 Z"
+        fill="#FFFFFF" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M154 174 l3 6 6.5 0.8 -4.8 4.6 1.2 6.5 -5.9 -3.2 -5.9 3.2 1.2 -6.5 -4.8 -4.6 6.5 -0.8 z"
+        fill="#000000" transform="scale(0.6) translate(102,118)"/>
+
+  <!-- left arm + newspaper -->
+  <path d="M74 166 Q54 176 58 194" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
+  <g transform="rotate(-10 54 198)">
+    <rect x="26" y="180" width="50" height="34" rx="2" fill="#FFFFFF" stroke="#000000" stroke-width="4"/>
+    <path d="M32 188 H52 M32 194 H70 M32 200 H70 M32 206 H60" stroke="#000000" stroke-width="2.6" stroke-linecap="round"/>
+    <rect x="56" y="186" width="14" height="10" fill="none" stroke="#000000" stroke-width="2.4"/>
+  </g>
+  <circle cx="58" cy="194" r="9" fill="#FFFFFF" stroke="#000000" stroke-width="4"/>
+
+  <!-- right arm + pencil -->
+  <path d="M166 166 Q188 160 190 140" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="190" cy="138" r="9" fill="#FFFFFF" stroke="#000000" stroke-width="4"/>
+  <g transform="rotate(28 192 134)">
+    <rect x="186" y="78" width="11" height="46" fill="#FFFFFF" stroke="#000000" stroke-width="4"/>
+    <path d="M186 78 L191.5 62 L197 78 Z" fill="#FFFFFF" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M191.5 62 L191.5 74" stroke="#000000" stroke-width="2.4"/>
+    <path d="M186 124 L197 124" stroke="#000000" stroke-width="4"/>
+    <path d="M186 98 L197 98" stroke="#000000" stroke-width="2.4"/>
+  </g>
+
+  <!-- little press badge star on chest -->
+  <path d="M120 164 l3.4 6.8 7.6 1.1 -5.5 5.3 1.3 7.5 -6.8 -3.6 -6.8 3.6 1.3 -7.5 -5.5 -5.3 7.6 -1.1 z"
+        fill="#000000"/>
+</svg>
