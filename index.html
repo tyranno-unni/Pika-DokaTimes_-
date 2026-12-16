@@ -328,6 +328,90 @@
     .archive-links { width: 100%; }
     .archive-links a { flex: 1; text-align: center; }
   }
+
+  /* ── 1~4면 미리보기 모달 ── */
+  .preview { position: relative; cursor: pointer; }
+  .preview-badge {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: rgba(17, 17, 17, 0.85);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 10px;
+    border-radius: 6px;
+    pointer-events: none;
+  }
+  .archive-thumb { position: relative; cursor: pointer; }
+  .modal-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.78);
+    z-index: 9999;
+    flex-direction: column;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 16px;
+    background: #141414;
+    color: #fff;
+    border-bottom: 1px solid #333;
+    flex-wrap: wrap;
+  }
+  .modal-title { font-size: 15px; font-weight: 700; }
+  .modal-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .modal-actions a {
+    color: #111;
+    background: #fff;
+    text-decoration: none;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 6px 11px;
+    border-radius: 6px;
+  }
+  .modal-actions a.primary-dl { background: #1e40af; color: #fff; }
+  .modal-close {
+    background: transparent;
+    color: #fff;
+    border: 1px solid #555;
+    border-radius: 6px;
+    padding: 5px 11px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .modal-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px 12px 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+  .modal-page-wrap {
+    width: 100%;
+    max-width: 760px;
+    background: #fff;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+  }
+  .modal-page-label {
+    background: #f3f2ef;
+    color: #333;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-bottom: 1px solid #e2dfd7;
+  }
+  .modal-page-wrap img { display: block; width: 100%; height: auto; }
 </style>
 </head>
 <body>
@@ -345,8 +429,9 @@
     <h2>최신호 · 제4호</h2>
 
     <div class="issue-card">
-      <a class="preview" href="issues/2026-12-17/Pika-Doka-Times-2026-12-17-A4.pdf" download aria-label="제4호 A4 PDF 다운로드">
+      <a class="preview" href="#preview" onclick="openPreview('2026-12-17', '제4호 · 2026년 12월 17일 목요일'); return false;" aria-label="제4호 1~4면 미리보기">
         <img src="issues/2026-12-17/preview-page1.jpg" alt="Pika Doka Times 제4호 1면 미리보기" width="900" height="1273" loading="eager">
+        <span class="preview-badge">🔍 1~4면 미리보기</span>
       </a>
 
       <div class="issue-info">
@@ -363,6 +448,9 @@
         </ul>
 
         <div class="buttons">
+          <a class="btn" href="#preview" onclick="openPreview('2026-12-17', '제4호 · 2026년 12월 17일 목요일'); return false;">
+            1~4면 크게 미리보기 <span class="file-info">다운로드 전 내용 먼저 보기</span>
+          </a>
           <a class="btn primary" href="issues/2026-12-17/Pika-Doka-Times-2026-12-17-A4.pdf" download>
             A4 PDF 다운로드 <span class="file-info">4쪽 세로 · 약 473KB</span>
           </a>
@@ -408,7 +496,7 @@
     <ul class="archive-list">
       <!-- 새 호가 나오면 이 <li> 전체를 복사해 목록 맨 위에 붙여 넣고 번호·날짜·파일 경로만 바꿉니다. -->
       <li>
-        <a class="archive-thumb" href="issues/2026-12-16/Pika-Doka-Times-2026-12-16-A4.pdf" download aria-label="제3호 A4 PDF 다운로드">
+        <a class="archive-thumb" href="#preview" onclick="openPreview('2026-12-16', '제3호 · 2026년 12월 16일 수요일'); return false;" aria-label="제3호 1~4면 미리보기">
           <img src="issues/2026-12-16/preview-page1.jpg" alt="제3호 1면 미리보기" loading="lazy">
         </a>
         <div class="archive-main">
@@ -423,7 +511,7 @@
       </li>
 
       <li>
-        <a class="archive-thumb" href="issues/2026-12-15/Pika-Doka-Times-2026-12-15-A4.pdf" download aria-label="제2호 A4 PDF 다운로드">
+        <a class="archive-thumb" href="#preview" onclick="openPreview('2026-12-15', '제2호 · 2026년 12월 15일 화요일'); return false;" aria-label="제2호 1~4면 미리보기">
           <img src="issues/2026-12-15/preview-page1.jpg" alt="제2호 1면 미리보기" loading="lazy">
         </a>
         <div class="archive-main">
@@ -438,7 +526,7 @@
       </li>
 
       <li>
-        <a class="archive-thumb" href="issues/2026-12-14/Pika-Doka-Times-2026-12-14-A4.pdf" download aria-label="제1호 A4 PDF 다운로드">
+        <a class="archive-thumb" href="#preview" onclick="openPreview('2026-12-14', '제1호 · 2026년 12월 14일 월요일'); return false;" aria-label="제1호 1~4면 미리보기">
           <img src="issues/2026-12-14/preview-page1.jpg" alt="제1호 1면 미리보기" loading="lazy">
         </a>
         <div class="archive-main">
@@ -523,6 +611,53 @@
     <p class="license-note">모든 사진은 퍼블릭 도메인·CC0·CC BY·CC BY-SA(출처 표기) 또는 자체 제작 그림만 사용합니다. CC BY-SA 사진은 흑백 변환·축소해 같은 라이선스로 사용했습니다. 저작권이 있는 캐릭터 그림과 언론사 사진은 사용하지 않습니다. 폰트: Gowun Dodum, UnifrakturMaguntia (SIL Open Font License).</p>
   </section>
 </footer>
+
+<div class="modal-backdrop" id="previewModal" onclick="if (event.target === this) closePreview();" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-header">
+    <div class="modal-title" id="modalTitle">미리보기</div>
+    <div class="modal-actions">
+      <a id="modalDlA4" class="primary-dl" href="#" download>A4 PDF 다운로드</a>
+      <a id="modalDlA3" href="#" download>A3 소책자 다운로드</a>
+      <button type="button" class="modal-close" onclick="closePreview()">닫기 ✕</button>
+    </div>
+  </div>
+  <div class="modal-body" id="modalBody" onclick="if (event.target === this) closePreview();"></div>
+</div>
+
+<script>
+  function openPreview(dateStr, title) {
+    var modal = document.getElementById('previewModal');
+    document.getElementById('modalTitle').textContent = 'Pika Doka Times ' + title;
+    document.getElementById('modalDlA4').href = 'issues/' + dateStr + '/Pika-Doka-Times-' + dateStr + '-A4.pdf';
+    document.getElementById('modalDlA3').href = 'issues/' + dateStr + '/Pika-Doka-Times-' + dateStr + '-A3.pdf';
+    var body = document.getElementById('modalBody');
+    body.innerHTML = '';
+    for (var p = 1; p <= 4; p++) {
+      var wrap = document.createElement('div');
+      wrap.className = 'modal-page-wrap';
+      var lbl = document.createElement('div');
+      lbl.className = 'modal-page-label';
+      lbl.textContent = p + '면 / 4면';
+      var img = document.createElement('img');
+      img.src = 'issues/' + dateStr + '/Pika-Doka-Times-' + dateStr + '-A4-p' + p + '.png';
+      img.alt = title + ' ' + p + '면';
+      img.loading = p === 1 ? 'eager' : 'lazy';
+      wrap.appendChild(lbl);
+      wrap.appendChild(img);
+      body.appendChild(wrap);
+    }
+    body.scrollTop = 0;
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closePreview() {
+    document.getElementById('previewModal').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closePreview();
+  });
+</script>
 
 </body>
 </html>
