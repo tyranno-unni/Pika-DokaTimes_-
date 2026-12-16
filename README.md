@@ -1,6 +1,8 @@
 # Pika Doka Times
 
 매일 아침 어린이 눈높이로 세상 이야기를 정리한 무료 어린이 일간 신문입니다.
+모든 사진은 퍼블릭 도메인·CC0·CC BY·CC BY-SA(출처 표기)만 사용했습니다.
 
 - 공개 사이트: https://tyranno-unni.github.io/Pika-DokaTimes_-/
-- 최신호 PDF: https://tyranno-unni.github.io/Pika-DokaTimes_-/issues/2026-12-16/Pika-Doka-Times-2026-12-16-A4.pdf
+- 발행 호: 제1호 2026-12-14 · 제2호 2026-12-15 · 제3호 2026-12-16 · 제4호 2026-12-17
+- 호마다 A4 세로 4쪽 PDF와 A3 가로 2쪽 반 접기 소책자 PDF를 함께 제공합니다.

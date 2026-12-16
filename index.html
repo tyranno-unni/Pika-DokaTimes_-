@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Pika Doka Times — 매일 아침 무료 어린이 일간 신문</title>
 <meta name="description" content="Pika Doka Times는 그날의 세상 이야기를 어린이 눈높이로 정리한 무료 일간 신문입니다. A4 세로 4쪽과 A3 반 접기 소책자 PDF를 무료로 내려받아 인쇄해 보세요.">
-<link rel="icon" href="img/mascot.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
@@ -41,20 +40,9 @@
   .masthead {
     max-width: 880px;
     margin: 0 auto;
-    padding: 22px 0 16px;
+    padding: 26px 0 16px;
     border-bottom: 3px double var(--line-strong);
     text-align: center;
-  }
-  .masthead-inner {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 14px;
-  }
-  .masthead .mascot {
-    width: 64px;
-    height: 64px;
-    flex: 0 0 auto;
   }
   .kicker {
     margin: 0 0 2px;
@@ -66,7 +54,7 @@
     margin: 0;
     font-family: "UnifrakturMaguntia", Georgia, serif;
     font-weight: 400;
-    font-size: clamp(34px, 8.5vw, 54px);
+    font-size: clamp(36px, 9vw, 58px);
     line-height: 1.05;
     letter-spacing: 0.5px;
   }
@@ -251,14 +239,22 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    justify-content: space-between;
-    gap: 10px 16px;
+    gap: 12px 16px;
     background: var(--card);
     border: 1.5px solid var(--line);
     border-radius: var(--radius);
     padding: 13px 16px;
   }
-  .archive-main { min-width: 0; }
+  .archive-thumb {
+    flex: 0 0 auto;
+    width: 62px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    overflow: hidden;
+    background: #fff;
+  }
+  .archive-thumb img { display: block; width: 100%; height: auto; }
+  .archive-main { min-width: 0; flex: 1 1 220px; }
   .archive-main .issue-no { font-weight: 700; font-size: 16px; margin-right: 8px; }
   .archive-main .issue-date { color: var(--muted); font-size: 13.5px; }
   .archive-main .issue-teaser {
@@ -281,6 +277,7 @@
     border: 1.5px solid var(--ink);
     border-radius: 8px;
     background: #fff;
+    white-space: nowrap;
   }
   .archive-links a:hover { background: var(--soft); }
 
@@ -303,19 +300,15 @@
     font-size: 12.5px;
     color: var(--muted);
   }
-  .footer-brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: var(--ink);
-    font-size: 13px;
-    margin-bottom: 14px;
-  }
-  .footer-brand img { width: 40px; height: 40px; }
   .credits h3 {
     margin: 0 0 6px;
     color: var(--ink);
     font-size: 13.5px;
+  }
+  .credits h4 {
+    margin: 10px 0 4px;
+    color: var(--ink);
+    font-size: 12.8px;
   }
   .credits ul {
     margin: 0 0 8px;
@@ -327,8 +320,7 @@
 
   @media (max-width: 640px) {
     body { padding: 0 13px 32px; }
-    .masthead-inner { flex-direction: column; gap: 4px; }
-    .masthead .mascot { width: 54px; height: 54px; }
+    .masthead { padding-top: 20px; }
     .issue-card { grid-template-columns: 1fr; padding: 14px; gap: 14px; }
     .preview { max-width: 320px; margin: 0 auto; }
     .guide-grid { grid-template-columns: 1fr; }
@@ -341,46 +333,41 @@
 <body>
 
 <header class="masthead">
-  <div class="masthead-inner">
-    <img class="mascot" src="img/mascot.svg" alt="Pika Doka Times 마스코트 토리">
-    <div>
-      <p class="kicker">매일 아침, 어린이를 위한 무료 일간 신문</p>
-      <h1>Pika Doka Times</h1>
-      <p class="tagline">세상 이야기와 생각하는 힘이 자라는 우리들의 신문</p>
-    </div>
-  </div>
+  <p class="kicker">매일 아침, 어린이를 위한 무료 일간 신문</p>
+  <h1>Pika Doka Times</h1>
+  <p class="tagline">세상 이야기와 생각하는 힘이 자라는 우리들의 신문 · 제1호 ~ 제4호</p>
 </header>
 
 <main>
   <!-- ───────── 최신호 ───────── -->
   <section class="latest" id="latest">
     <span class="section-label">오늘의 신문</span>
-    <h2>최신호 · 제1호</h2>
+    <h2>최신호 · 제4호</h2>
 
     <div class="issue-card">
-      <a class="preview" href="issues/2026-12-16/Pika-Doka-Times-2026-12-16-A4.pdf" download aria-label="제1호 A4 PDF 다운로드">
-        <img src="issues/2026-12-16/preview-page1.jpg" alt="Pika Doka Times 제1호 1면 미리보기" width="900" height="1273" loading="eager">
+      <a class="preview" href="issues/2026-12-17/Pika-Doka-Times-2026-12-17-A4.pdf" download aria-label="제4호 A4 PDF 다운로드">
+        <img src="issues/2026-12-17/preview-page1.jpg" alt="Pika Doka Times 제4호 1면 미리보기" width="900" height="1273" loading="eager">
       </a>
 
       <div class="issue-info">
         <div class="issue-meta">
-          <span class="no">제1호</span>
-          <span class="date">2026년 12월 16일 수요일</span>
+          <span class="no">제4호</span>
+          <span class="date">2026년 12월 17일 목요일</span>
         </div>
 
         <ul class="headlines">
-          <li>몽골서 앞다리 짧은 새 친척 공룡 '비비다베나트릭스' 화석 발견!</li>
-          <li>제주 바다에 남방큰돌고래 166마리 한꺼번에! 역대 최대 규모 포착</li>
-          <li>AI와 함께 찾아낸 새 '왜소행성' 후보 · 레고 로봇 대회 소식</li>
-          <li>오늘의 신조어 · 넌센스 퀴즈 · 명언 따라쓰기 · 6×6 스도쿠 · 숨은그림찾기</li>
+          <li>"귀여움이 세상을 구한다!" 연말 인기 캐릭터 상품 열풍 · 케이크 예약 5배</li>
+          <li>말 걸면 스스로 대답하는 디즈니의 AI 로봇 캐릭터 3종</li>
+          <li>겨울에 만나는 봄, 국립농업박물관 《나비효과: 나비 정원으로의 초대》</li>
+          <li>안세영·오상욱 금빛 '올림픽 챔피언 배지' · 늑구와 부캉이 · 미니 악어와 7m 악어</li>
         </ul>
 
         <div class="buttons">
-          <a class="btn primary" href="issues/2026-12-16/Pika-Doka-Times-2026-12-16-A4.pdf" download>
-            A4 PDF 다운로드 <span class="file-info">4쪽 세로 · 약 2.9MB</span>
+          <a class="btn primary" href="issues/2026-12-17/Pika-Doka-Times-2026-12-17-A4.pdf" download>
+            A4 PDF 다운로드 <span class="file-info">4쪽 세로 · 약 473KB</span>
           </a>
-          <a class="btn" href="issues/2026-12-16/Pika-Doka-Times-2026-12-16-A3.pdf" download>
-            A3 소책자 PDF 다운로드 <span class="file-info">반 접기 2쪽 · 약 2.9MB</span>
+          <a class="btn" href="issues/2026-12-17/Pika-Doka-Times-2026-12-17-A3.pdf" download>
+            A3 소책자 PDF 다운로드 <span class="file-info">반 접기 2쪽 · 약 472KB</span>
           </a>
         </div>
       </div>
@@ -408,7 +395,7 @@
         <ol>
           <li>A3 용지에 <b>양면 인쇄</b>를 선택해요.</li>
           <li>뒤집는 방향은 <b>‘짧은 쪽 넘김’</b>으로 놓아요.</li>
-          <li>다 인쇄하면 가운데 선을 따라 <b>반으로 접어요</b>. 가운데 80mm 타공 가이드에 구멍을 뚫어 파일철에 끼울 수 있어요.</li>
+          <li>다 인쇄하면 가운데 선을 따라 <b>반으로 접어요</b>. 접는 자리에 안내선이 그려져 있어요.</li>
         </ol>
         <p class="note">A3 프린터가 없다면 A4 버전을 인쇄해 두 장을 위아래로 놓고 읽어도 좋아요.</p>
       </div>
@@ -421,14 +408,47 @@
     <ul class="archive-list">
       <!-- 새 호가 나오면 이 <li> 전체를 복사해 목록 맨 위에 붙여 넣고 번호·날짜·파일 경로만 바꿉니다. -->
       <li>
+        <a class="archive-thumb" href="issues/2026-12-16/Pika-Doka-Times-2026-12-16-A4.pdf" download aria-label="제3호 A4 PDF 다운로드">
+          <img src="issues/2026-12-16/preview-page1.jpg" alt="제3호 1면 미리보기" loading="lazy">
+        </a>
         <div class="archive-main">
-          <span class="issue-no">제1호</span>
+          <span class="issue-no">제3호</span>
           <span class="issue-date">2026년 12월 16일 수요일</span>
-          <p class="issue-teaser">몽골 신종 공룡 화석 · 남방큰돌고래 166마리 · AI 왜소행성 후보 · 레고 로봇 대회 · 겨울 두뇌 챌린지</p>
+          <p class="issue-teaser">몽골 신종 공룡 '비비다베나트릭스' · 제주 남방큰돌고래 166마리 · AI 왜소행성 후보 · 레고 로봇 대회 · 고인돌 · 겨울 두뇌 챌린지</p>
         </div>
         <div class="archive-links">
           <a href="issues/2026-12-16/Pika-Doka-Times-2026-12-16-A4.pdf" download>A4 PDF</a>
-          <a href="issues/2026-12-16/Pika-Doka-Times-2026-12-16-A3.pdf" download>A3 PDF</a>
+          <a href="issues/2026-12-16/Pika-Doka-Times-2026-12-16-A3.pdf" download>A3 양면 소책자 PDF</a>
+        </div>
+      </li>
+
+      <li>
+        <a class="archive-thumb" href="issues/2026-12-15/Pika-Doka-Times-2026-12-15-A4.pdf" download aria-label="제2호 A4 PDF 다운로드">
+          <img src="issues/2026-12-15/preview-page1.jpg" alt="제2호 1면 미리보기" loading="lazy">
+        </a>
+        <div class="archive-main">
+          <span class="issue-no">제2호</span>
+          <span class="issue-date">2026년 12월 15일 화요일</span>
+          <p class="issue-teaser">사람 손길 읽는 AI 고양이 로봇 '페페' · 동파 예방 · 양재천 겨울눈놀이터 · 기회비용과 용돈 기입장 · NASA 어린이 우주 기자단 · 경주 월성 해자</p>
+        </div>
+        <div class="archive-links">
+          <a href="issues/2026-12-15/Pika-Doka-Times-2026-12-15-A4.pdf" download>A4 PDF</a>
+          <a href="issues/2026-12-15/Pika-Doka-Times-2026-12-15-A3.pdf" download>A3 양면 소책자 PDF</a>
+        </div>
+      </li>
+
+      <li>
+        <a class="archive-thumb" href="issues/2026-12-14/Pika-Doka-Times-2026-12-14-A4.pdf" download aria-label="제1호 A4 PDF 다운로드">
+          <img src="issues/2026-12-14/preview-page1.jpg" alt="제1호 1면 미리보기" loading="lazy">
+        </a>
+        <div class="archive-main">
+          <span class="issue-no">제1호</span>
+          <span class="issue-date">2026년 12월 14일 월요일</span>
+          <p class="issue-teaser">쌍둥이 판다 루이바오·후이바오 환송식 · 겨울 빙판길 안전 · 서울빛초롱축제 · '박리다매' 경제 교실 · AI 예술 전시 '기계 기억: 우주' · 손흥민 찰칵 세리머니 · 경주읍성 성벽 228m</p>
+        </div>
+        <div class="archive-links">
+          <a href="issues/2026-12-14/Pika-Doka-Times-2026-12-14-A4.pdf" download>A4 PDF</a>
+          <a href="issues/2026-12-14/Pika-Doka-Times-2026-12-14-A3.pdf" download>A3 양면 소책자 PDF</a>
         </div>
       </li>
     </ul>
@@ -438,34 +458,66 @@
   <section class="about" id="about">
     <h2>Pika Doka Times는?</h2>
     <div class="about-box">
-      <p>매일 아침 그날의 세상 이야기를 어린이 눈높이로 정리한 <b>무료 일간 신문</b>이에요. 시사·경제·과학·역사·상식을 두루 담고, 명언 따라쓰기·스도쿠·숨은그림찾기 같은 두뇌 놀이 코너도 매일 새롭게 바뀝니다.</p>
+      <p>매일 아침 그날의 세상 이야기를 어린이 눈높이로 정리한 <b>무료 일간 신문</b>이에요. 시사·경제·과학·역사·상식을 두루 담고, 명언 따라쓰기·스도쿠·미로 찾기·숨은그림찾기 같은 두뇌 놀이 코너도 매일 새롭게 바뀝니다.</p>
       <p>누구나 무료로 내려받아 가정에서 인쇄해 읽을 수 있어요. 학교·도서관·학원에서도 자유롭게 활용해 주세요.</p>
-      <p>모든 호는 <b>저작권 걱정 없는 사진(퍼블릭 도메인·CC0·출처 표기가 필요한 오픈 라이선스)</b>과 자체 제작 일러스트로만 만들며, 저작권이 있는 캐릭터나 언론사 사진은 사용하지 않습니다.</p>
+      <p>모든 호는 <b>저작권 걱정 없는 사진(퍼블릭 도메인·CC0·CC BY·CC BY-SA)</b>과 자체 제작 그림으로만 만들며, 저작권이 있는 캐릭터 그림이나 언론사 사진은 사용하지 않습니다.</p>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="footer-brand">
-    <img src="img/mascot.svg" alt="">
-    <div><b>Pika Doka Times</b><br>매일 아침 무료 어린이 일간 신문</div>
-  </div>
-
   <section class="credits" aria-label="사진 및 일러스트 출처">
     <h3>사진 · 일러스트 출처 및 라이선스</h3>
+
+    <h4>제4호 (2026-12-17)</h4>
     <ul>
-      <li><b>제1호 (2026-12-16)</b></li>
+      <li>나비 사진: Charles J. Sharp — CC BY-SA 3.0 ·
+        <a href="https://commons.wikimedia.org/wiki/File:Peacock_butterfly_(Aglais_io)_2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li>
+      <li>악어 사진: Dewet — CC BY-SA 2.0 ·
+        <a href="https://commons.wikimedia.org/wiki/File:NileCrocodile.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li>
+      <li>그 밖의 그림: Pika Doka Times 자체 제작 (저작권 없음)</li>
+    </ul>
+
+    <h4>제3호 (2026-12-16)</h4>
+    <ul>
       <li>명왕성 사진: NASA / Johns Hopkins University Applied Physics Laboratory / Southwest Research Institute — 퍼블릭 도메인 ·
         <a href="https://images.nasa.gov/details/PIA19952" target="_blank" rel="noopener">NASA PIA19952</a></li>
       <li>큰돌고래 사진: NOAA (OAR/National Undersea Research Program, M. Herko) — 퍼블릭 도메인 ·
         <a href="https://commons.wikimedia.org/wiki/File:Bottlenose_dolphin_mother_and_juvenile.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li>
       <li>공룡 화석 사진: Gary Todd — CC0 1.0 ·
         <a href="https://commons.wikimedia.org/wiki/File:Dinosaur_Egg_Museum,_Xixia_Dinosaur_Park-_Psittacosaurus_Skeleton_01.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li>
-      <li>레고 로봇 대회 사진: Alex Granato — <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> ·
+      <li>레고 로봇 대회 사진: Alex Granato — CC BY-SA 4.0 ·
         <a href="https://commons.wikimedia.org/wiki/File:First_Lego_League_Robotics_Competition-In-Progress.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li>
-      <li>숨은그림찾기 그림 · 마스코트 ‘토리’: Pika Doka Times 자체 제작 (저작권 없음)</li>
+      <li>숨은그림찾기 그림: Pika Doka Times 자체 제작 (저작권 없음)</li>
     </ul>
-    <p class="license-note">모든 사진은 퍼블릭 도메인·CC0·오픈 라이선스(출처 표기) 또는 자체 제작 이미지만 사용합니다. 저작권 있는 캐릭터와 언론사 사진은 사용하지 않습니다. 폰트: Gowun Dodum, UnifrakturMaguntia (SIL Open Font License).</p>
+
+    <h4>제2호 (2026-12-15)</h4>
+    <ul>
+      <li>눈썰매 사진: Ciara Ní Riain — CC BY-SA 4.0 ·
+        <a href="https://commons.wikimedia.org/wiki/File:Sledding_Aarhus_University_Park_01.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li>
+      <li>로켓 사진: NASA — 퍼블릭 도메인 (아폴로 11호 발사) ·
+        <a href="https://commons.wikimedia.org/wiki/File:Apollo_11_Launch2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li>
+      <li>경주 대릉원 사진: Basile Morin — CC BY-SA 4.0 ·
+        <a href="https://commons.wikimedia.org/wiki/File:Sunset_over_the_Tumuli_Park_in_Gyeongju_Historic_Site_Wolseong_District_South_Korea.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li>
+      <li>그 밖의 그림: Pika Doka Times 자체 제작 (저작권 없음)</li>
+    </ul>
+
+    <h4>제1호 (2026-12-14)</h4>
+    <ul>
+      <li>판다 사진: Aaron Logan — CC BY 1.0 ·
+        <a href="https://commons.wikimedia.org/wiki/File:Lightmatter_panda.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li>
+      <li>보드게임 사진: Carlos Pacheco — CC BY 2.0 ·
+        <a href="https://commons.wikimedia.org/wiki/File:Betrayal_at_House_on_the_Hill_setup.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li>
+      <li>안드로메다은하 사진: Adam Evans — CC BY 2.0 ·
+        <a href="https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li>
+      <li>축구 경기 사진: Clément Bucco-Lechat — CC BY-SA 4.0 ·
+        <a href="https://commons.wikimedia.org/wiki/File:Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Yacine_Brahimi_(Alg)_face_%C3%A0_Taron_Voskanyan_(Arm).jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li>
+      <li>경주 대릉원 사진: Basile Morin — CC BY-SA 4.0 ·
+        <a href="https://commons.wikimedia.org/wiki/File:Sunset_over_the_Tumuli_Park_in_Gyeongju_Historic_Site_Wolseong_District_South_Korea.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li>
+      <li>그 밖의 그림: Pika Doka Times 자체 제작 (저작권 없음)</li>
+    </ul>
+
+    <p class="license-note">모든 사진은 퍼블릭 도메인·CC0·CC BY·CC BY-SA(출처 표기) 또는 자체 제작 그림만 사용합니다. CC BY-SA 사진은 흑백 변환·축소해 같은 라이선스로 사용했습니다. 저작권이 있는 캐릭터 그림과 언론사 사진은 사용하지 않습니다. 폰트: Gowun Dodum, UnifrakturMaguntia (SIL Open Font License).</p>
   </section>
 </footer>
 
